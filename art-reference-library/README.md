@@ -1,4 +1,4 @@
-# 视觉创作参考 · Art Reference Library
+# 艺术灵感博物馆 · Art Inspiration Museum
 
 从艺术参考出发，寻找视觉方向、分析图片并整理可执行的创作方案。
 

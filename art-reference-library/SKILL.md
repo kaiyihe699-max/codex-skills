@@ -3,7 +3,7 @@ name: art-reference-library
 description: Develop visual concepts grounded in an art reference library; use for finding artistic inspiration, analyzing reference images, building practical image, photography, poster or video directions, and comparing results to a visual brief.
 ---
 
-# 视觉创作参考
+# 艺术灵感博物馆
 
 以 `references/library.json` 的具体作品为线索，把想法转化为可制作的视觉方案。资料是 2026-10-11 的 0.5-complete，共 1,128 张参考卡；其标注的核验状态不代表本次重新核验。作品是主角，知识和工具服务于创作。
 
