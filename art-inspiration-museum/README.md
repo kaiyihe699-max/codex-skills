@@ -7,7 +7,7 @@
 ## 安装
 
 ```bash
-npx skills add kaiyihe699-max/codex-skills --skill art-reference-library
+npx skills add kaiyihe699-max/codex-skills --skill art-inspiration-museum
 ```
 
 也可将本目录复制到 Codex 的 skills 目录。
@@ -16,7 +16,7 @@ npx skills add kaiyihe699-max/codex-skills --skill art-reference-library
 
 向支持该 Skill 的助手描述创作主题、媒介和想要的感觉，例如：
 
-> 使用 $art-reference-library，帮我为一组安静、温暖的室内摄影寻找三个独立的视觉方向。
+> 使用 $art-inspiration-museum，帮我为一组安静、温暖的室内摄影寻找三个独立的视觉方向。
 
 也可用 Python 3 搜索或查看一张完整参考卡：
 

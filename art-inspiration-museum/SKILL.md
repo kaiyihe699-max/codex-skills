@@ -1,5 +1,5 @@
 ---
-name: art-reference-library
+name: art-inspiration-museum
 description: Develop visual concepts grounded in an art reference library; use for finding artistic inspiration, analyzing reference images, building practical image, photography, poster or video directions, and comparing results to a visual brief.
 ---
 

@@ -37,7 +37,7 @@ Photo previews need Python 3.10+ and Pillow. [First-run guide / 首次试用](ge
 
 | Skill | Purpose |
 | --- | --- |
-| [艺术灵感博物馆 / art-reference-library](art-reference-library/) | Find art references and turn visual features into practical creative directions. |
+| [艺术灵感博物馆 / art-inspiration-museum](art-inspiration-museum/) | Find art references and turn visual features into practical creative directions. |
 | [dream-sequence](dream-sequence/) | Turn stories, keywords, or references into connected dreamlike visual sequences. |
 | [film-scan-lab](film-scan-lab/) | Analyze, invert, restore, and archive film scans or camera reproductions. |
 | [generate-lut](generate-lut/) | Generate, adjust, preview, batch-apply, and package creative or technical LUTs. |
